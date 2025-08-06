@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Learn Greek Now - Full Course</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Learn Greek Now 🇬🇷</h1>
+        <p>Learn conversational Greek with audio, visuals, grammar notes, and progress tracking.</p>
+        <nav>
+            <button onclick="showLesson('lesson1')">Beginner: Meeting Someone</button>
+            <button onclick="showLesson('lesson2')">Beginner: Ordering Food</button>
+            <button onclick="showLesson('lesson3')">Intermediate: Asking Directions</button>
+            <button onclick="showLesson('grammar')">Grammar Reference</button>
+        </nav>
+
+        <section id="lesson1" class="lesson active">
+            <h2>Lesson 1: Meeting Someone</h2>
+            <div class="phrase" onclick="speak('Yia sou')">👋 Γειά σου (Yia sou) – Hello (informal)</div>
+            <div class="phrase" onclick="speak('Kalimera')">☀️ Καλημέρα (Kalimera) – Good morning</div>
+            <div class="phrase" onclick="speak('Ti kaneis')">❓ Τι κάνεις; (Ti kaneis?) – How are you?</div>
+            <div class="phrase" onclick="speak('Me lene')">🧍 Με λένε… (Me lene…) – My name is...</div>
+            <div class="phrase" onclick="speak('Harika')">😊 Χάρηκα (Harika) – Nice to meet you</div>
+            <div class="grammar-note">
+                <h3>🧠 Grammar Note: Saying "My Name Is"</h3>
+                <p><strong>Με λένε</strong> means "They call me" — literally!</p>
+                <p>It’s a common way to introduce yourself. Example:</p>
+                <p><em>Με λένε Νίκο – They call me Niko</em></p>
+            </div>
+            <button onclick="markComplete('lesson1')">✔️ Mark Lesson 1 Complete</button>
+        </section>
+
+        <section id="lesson2" class="lesson">
+            <h2>Lesson 2: Ordering Food</h2>
+            <div class="phrase" onclick="speak('Parakalo')">🙏 Παρακαλώ (Parakalo) – Please</div>
+            <div class="phrase" onclick="speak('Efharisto')">🙏 Ευχαριστώ (Efharisto) – Thank you</div>
+            <div class="phrase" onclick="speak('To nero parakalo')">💧 Το νερό, παρακαλώ (To nero, parakalo) – Water, please</div>
+            <div class="phrase" onclick="speak('Poso kanei')">💶 Πόσο κάνει; (Poso kanei?) – How much is it?</div>
+            <div class="phrase" onclick="speak('To logariasmo parakalo')">💵 Τον λογαριασμό, παρακαλώ (Ton logariasmo, parakalo) – The bill, please</div>
+            <div class="grammar-note">
+                <h3>🧠 Grammar Note: Articles & Politeness</h3>
+                <p>The word <strong>παρακαλώ</strong> means "please" and is used often in polite requests.</p>
+                <p>Greek articles change depending on the noun's gender and case. For example:</p>
+                <ul>
+                    <li>το νερό (neuter) – the water</li>
+                    <li>τον λογαριασμό (masculine, accusative) – the bill</li>
+                </ul>
+            </div>
+            <button onclick="markComplete('lesson2')">✔️ Mark Lesson 2 Complete</button>
+        </section>
+
+        <section id="lesson3" class="lesson">
+            <h2>Lesson 3: Asking Directions</h2>
+            <div class="phrase" onclick="speak('Pou ine to metro')">🚇 Πού είναι το μετρό; (Pou ine to metro?) – Where is the metro?</div>
+            <div class="phrase" onclick="speak('Poso makria ine')">🛤️ Πόσο μακριά είναι; (Poso makria ine?) – How far is it?</div>
+            <div class="phrase" onclick="speak('Mporo na paw')">➡️ Μπορώ να πάω; (Mporo na paw?) – Can I go?</div>
+            <div class="phrase" onclick="speak('Deksia')">⬅️ Δεξιά (Deksia) – Right</div>
+            <div class="phrase" onclick="speak('Aristera')">➡️ Αριστερά (Aristera) – Left</div>
+            <div class="grammar-note">
+                <h3>🧠 Grammar Note: Asking Questions</h3>
+                <p>Greek questions often end with a semicolon <code>;</code>, pronounced as a question mark.</p>
+                <p>Example: <em>Πού είναι το μετρό;</em></p>
+            </div>
+            <button onclick="markComplete('lesson3')">✔️ Mark Lesson 3 Complete</button>
+        </section>
+
+        <section id="grammar" class="lesson">
+            <h2>Grammar Reference</h2>
+            <h3>Articles & Gender</h3>
+            <p>Greek nouns have genders: masculine, feminine, and neuter. The article changes accordingly:</p>
+            <ul>
+                <li><strong>ο</strong> – masculine (e.g., ο άντρας)</li>
+                <li><strong>η</strong> – feminine (e.g., η γυναίκα)</li>
+                <li><strong>το</strong> – neuter (e.g., το παιδί)</li>
+            </ul>
+            <h3>Common Phrases</h3>
+            <p>Learn how to introduce yourself, order food, and ask directions with proper grammar.</p>
+        </section>
+
+        <footer>
+            <button onclick="resetProgress()">🔄 Reset Progress</button>
+            <p id="status"></p>
+        </footer>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
